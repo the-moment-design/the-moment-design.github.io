@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>the mōment · Residential Interior Architecture</title>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="home">
+  <!-- Full-Screen Dark Splash: ō 2700K Light Ignition → Collapses Upward into 60px Dark Header -->
+  <div class="splash-stage" id="splashStage" role="dialog" aria-label="the mōment Opening">
+    <div class="splash-center">
+      <div class="splash-o-wrap">
+        <div class="splash-o-wash" aria-hidden="true"></div>
+        <div class="splash-macron-beam" aria-hidden="true"></div>
+        <img class="splash-o-img" src="assets/the_moment_symbol_o_white.png" alt="ō" width="72" height="101" />
+      </div>
+      <div class="splash-wordmark-wrap">
+        <img class="splash-wordmark-img" src="assets/the_moment_wordmark_white.png" alt="the mōment" width="172" height="24" />
+        <p class="splash-tagline">Residential Interior Architecture · 住宅室内设计</p>
+      </div>
+    </div>
+    <button type="button" class="splash-skip" id="splashSkipBtn">Skip</button>
+  </div>
+
+  <!-- Pure English 60px Dark Masthead & Level 2/3 Directory Drawer -->
+  <div id="site-header-slot"></div>
+
+  <main>
+    <!-- 100vw Edge-to-Edge Full-Bleed Real Live-Action Hero -->
+    <section class="home-hero" aria-label="At Four Living Light">
+      <video
+        class="hero-video"
+        id="heroLiveVideo"
+        src="assets/hero_live_film.mp4?v=5"
+        poster="assets/hero_live_poster.jpg?v=5"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+      ></video>
+      <div class="hero-clearing" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-bottom-row">
+          <div class="hero-copy">
+            <h1 class="hero-title">At Four</h1>
+            <p class="hero-subtitle-en">Residential interior architecture shaped by light and daily life.</p>
+            <p class="hero-subtitle-zh">专注于生活温度的住宅室内设计，以尺度与光影回应日常。</p>
+            <a class="doorway-link" href="projects.html">Explore Projects <span class="zh-sub">进入空间作品</span></a>
+          </div>
+          <div class="hero-controls">
+            <p class="hero-film-note">15:30 to 19:30 · At Four</p>
+            <button type="button" class="hero-toggle" id="heroVideoToggle">Pause</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ultra-Sparse Bilingual Studio Pause -->
+    <section class="home-statement reveal">
+      <div class="wrap home-statement-inner">
+        <div class="statement-lockup">
+          <h2 class="statement-quote-en">Before drawing the first wall,<br />we learn how you live.</h2>
+          <p class="statement-quote-zh">在画下第一面墙之前，先读懂住在这里的人。</p>
+        </div>
+        <div class="statement-side">
+          <div class="bilingual-copy">
+            <p class="copy-en">Born from Unknown Design as an independent residential studio dedicated to full-scope homes, renovations, and day-to-dusk light.</p>
+            <p class="copy-zh">源于 Unknown Design 的独立家居设计板块，专注私宅全案、旧宅更新与昼夜光影统筹。</p>
+          </div>
+          <a class="doorway-link" href="about.html">About the Studio <span class="zh-sub">关于我们</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strictly 2 Curated Asymmetric Residential Doorways -->
+    <section class="home-selected reveal">
+      <div class="wrap">
+        <div class="home-selected-head">
+          <h2 class="section-heading">Selected Spaces</h2>
+          <a class="doorway-link" href="projects.html">All Projects</a>
+        </div>
+
+        <div class="selected-asymmetric">
+          <a class="home-work-card" href="project.html?id=at-four">
+            <div class="work-frame ratio-wide">
+              <img src="assets/at_four_lantern_table.jpg" alt="At Four Residence" />
+            </div>
+            <div class="work-title-row">
+              <div class="work-title-stack">
+                <h3 class="work-title-en">At Four Residence</h3>
+                <p class="work-title-zh">午后四点之家</p>
+              </div>
+              <span class="work-meta-tag">Residence · 142 m²</span>
+            </div>
+            <div class="bilingual-copy">
+              <p class="copy-en">Rewriting the floor plan around a 15 cm entry ledge, generous dining clearance, and diffused afternoon light.</p>
+              <p class="copy-zh">把玄关十五公分搁板、餐桌净距与午后四点的斜阳写进平面，再谈材质与灯光。</p>
+            </div>
+          </a>
+
+          <a class="home-work-card is-offset" href="project.html?id=light-renovation">
+            <div class="work-frame ratio-tall">
+              <img src="assets/ep01_after_2700k.jpg" alt="2700K Light Study" />
+            </div>
+            <div class="work-title-row">
+              <div class="work-title-stack">
+                <h3 class="work-title-en">2700K Light Study</h3>
+                <p class="work-title-zh">不砸墙的光影改造</p>
+              </div>
+              <span class="work-meta-tag">Light Study · 96 m²</span>
+            </div>
+            <div class="bilingual-copy">
+              <p class="copy-en">Restoring evening warmth from 5000K overhead glare to 2700K low-level diffusion with zero demolition.</p>
+              <p class="copy-zh">从 5000K 顶灯直射到 2700K 低位漫射的零拆改实测。</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-slot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

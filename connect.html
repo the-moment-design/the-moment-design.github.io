@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect · the mōment</title>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="connect">
+  <div id="site-header-slot"></div>
+
+  <main>
+    <!-- 50/50 Architectural Doorway Split (Pure English H1 + Bilingual Form) -->
+    <section class="split-editorial">
+      <div class="split-text-pane">
+        <h1 class="page-title">Connect</h1>
+        <div class="bilingual-copy">
+          <p class="copy-en">
+            Whether planning a full-scope private residence or restoring comfort through light and spatial editing, every project begins with a quiet note about how you live.
+          </p>
+          <p class="copy-zh">
+            无论是一套准备重新梳理动线的私宅全案，还是一处希望通过光影与局部调整变回舒适的旧宅，都可以从一封简短的生活来信开始。
+          </p>
+        </div>
+
+        <div class="connect-info-block">
+          <div>
+            <p class="spec-label">New Commissions · 住宅项目委托</p>
+            <p class="spec-val">正式上线前替换为工作室真实邮箱</p>
+          </div>
+          <div>
+            <p class="spec-label">Press & Dialogues · 媒体与协作</p>
+            <p class="spec-val">正式上线前替换为对外联络通道</p>
+          </div>
+          <div>
+            <p class="spec-label">Practice Scope · 服务范围</p>
+            <p class="spec-val">Residence · Renovation · Light Study</p>
+          </div>
+          <div>
+            <p class="spec-label">Consultation · 初谈方式</p>
+            <p class="spec-val">By appointment · 预约制线上或面谈</p>
+          </div>
+        </div>
+
+        <form class="inquiry-form" id="connectInquiryForm">
+          <div class="field-group">
+            <label class="field-label" for="visitorName">Name<span class="zh-sub">怎么称呼你</span></label>
+            <input class="field-input" id="visitorName" name="name" type="text" placeholder="Your name · 你的姓名或称呼" required />
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Scope<span class="zh-sub">希望沟通的合作类型</span></span>
+            <div class="radio-strip">
+              <label class="radio-item"><input type="radio" name="scope" value="Full Residence 私宅全案" checked />Full Residence 私宅全案</label>
+              <label class="radio-item"><input type="radio" name="scope" value="Renovation 旧宅改造" />Renovation 旧宅改造</label>
+              <label class="radio-item"><input type="radio" name="scope" value="Light Study 光影优化" />Light Study 光影优化</label>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="projectScale">City & Area<span class="zh-sub">所在城市与大致面积</span></label>
+            <input class="field-input" id="projectScale" name="scale" type="text" placeholder="e.g. Shanghai · 120 m² · Spring schedule" />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="dailyGesture">First Gesture Home<span class="zh-sub">聊聊回家后的第一个动作，或最想改变的一处困扰</span></label>
+            <textarea class="field-textarea" id="dailyGesture" name="gesture" placeholder="Share a daily habit or lighting discomfort you hope to resolve..."></textarea>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="contactWay">Contact<span class="zh-sub">微信号或邮箱</span></label>
+            <input class="field-input" id="contactWay" name="contact" type="text" placeholder="WeChat ID or email" required />
+          </div>
+
+          <button type="submit" class="submit-btn">Send Inquiry</button>
+          <div class="form-receipt" id="connectReceipt" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="split-media-pane">
+        <img class="focus-night-window" src="assets/connect_night_window_hd.jpg?v=3" alt="Warm lit window at night" />
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-slot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

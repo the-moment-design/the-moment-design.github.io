@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · the mōment</title>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="projects">
+  <div id="site-header-slot"></div>
+
+  <main>
+    <!-- Pure English H1 (Red Arrow) + Bilingual Practice Intro -->
+    <section class="page-header-split">
+      <div class="wrap page-header-grid">
+        <h1 class="page-title">Projects</h1>
+        <div class="bilingual-copy">
+          <p class="copy-en">
+            We design private residences across scales, from full-scope homes and thoughtful urban renovations to zero-demolition lighting studies.
+          </p>
+          <p class="copy-zh">
+            我们承接不同尺度的住宅室内设计，涵盖私宅全案、旧宅更新与零拆改光影重组。点击任意空间进入完整平面尺度、生活动线与昼夜光影档案。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilingual Category Filters (Blue Arrow) + Pure English View Switcher (Red Arrow) -->
+    <section class="wrap">
+      <div class="projects-toolbar">
+        <div class="filter-tabs" role="tablist" aria-label="Project Filter">
+          <button type="button" class="tab-control is-active" data-filter="all">
+            <span class="tab-en">All</span><span class="tab-zh">全部</span>
+          </button>
+          <button type="button" class="tab-control" data-filter="full">
+            <span class="tab-en">Residence</span><span class="tab-zh">私宅全案</span>
+          </button>
+          <button type="button" class="tab-control" data-filter="renovation">
+            <span class="tab-en">Renovation</span><span class="tab-zh">旧宅改造</span>
+          </button>
+          <button type="button" class="tab-control" data-filter="light">
+            <span class="tab-en">Light Study</span><span class="tab-zh">光影研究</span>
+          </button>
+        </div>
+
+        <div class="view-switcher" role="group" aria-label="View Mode">
+          <button type="button" class="view-btn is-active" data-view="overview">Overview</button>
+          <button type="button" class="view-btn" data-view="index">Index</button>
+        </div>
+      </div>
+
+      <!-- Mode 1: Asymmetric Editorial Overview Gallery -->
+      <div class="projects-overview" id="projectsOverview"></div>
+
+      <!-- Mode 2: Archival Index with Live Hover Preview -->
+      <div class="projects-index-view" id="projectsIndexView">
+        <div class="archive-table" id="projectsArchiveList"></div>
+        <aside class="archive-preview-sticky" aria-label="Project Preview">
+          <div class="archive-preview-frame">
+            <img id="archivePreviewImg" src="assets/at_four_lantern_table.jpg" alt="Project Preview" />
+          </div>
+          <p class="meta-text" id="archivePreviewCaption">At Four Residence · 午后四点之家 · 142 m²</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-slot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
